@@ -1,0 +1,6 @@
+addition functionality.
+subtraction functionality.
+display.
+operation.
+percentage.
+first number.
